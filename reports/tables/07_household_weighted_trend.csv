@@ -1,0 +1,8 @@
+year,states_with_data,poverty_line,weighted_avg_median_income,weighted_poverty_absolute,weighted_gini
+2012,16,old poverty line,3807.0,1.74,0.402
+2014,16,old poverty line,4746.0,0.7,0.369
+2016,16,old poverty line,5431.0,0.39,0.37
+2019,16,revised 2019 poverty line,6123.0,5.77,0.374
+2020,16,revised 2019 poverty line,5402.0,8.62,
+2022,16,revised 2019 poverty line,6725.0,6.28,0.366
+2024,16,revised 2019 poverty line,7322.0,5.22,0.34

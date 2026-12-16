@@ -1,0 +1,17 @@
+state,year,gini,poverty_absolute,income_median,poverty_quartile_1_is_highest,inequality_group
+Sabah,2024,0.405,17.7,4890.0,1,Above average inequality
+Kelantan,2024,0.356,11.5,4083.0,1,Above average inequality
+Kedah,2024,0.334,8.4,4895.0,1,At or below average inequality
+Sarawak,2024,0.361,8.4,5504.0,1,Above average inequality
+Perak,2024,0.298,6.9,4687.0,2,At or below average inequality
+Pahang,2024,0.319,5.9,4975.0,2,At or below average inequality
+Terengganu,2024,0.263,5.8,6627.0,2,At or below average inequality
+Negeri Sembilan,2024,0.343,4.0,5591.0,2,Above average inequality
+Perlis,2024,0.334,3.6,4950.0,3,At or below average inequality
+Melaka,2024,0.337,3.0,6891.0,3,Above average inequality
+Johor,2024,0.348,2.5,7712.0,3,Above average inequality
+W.P. Labuan,2024,0.327,2.0,7383.0,3,At or below average inequality
+Pulau Pinang,2024,0.311,1.9,7386.0,4,At or below average inequality
+W.P. Kuala Lumpur,2024,0.375,1.0,10802.0,4,Above average inequality
+Selangor,2024,0.332,0.9,10726.0,4,At or below average inequality
+W.P. Putrajaya,2024,0.324,0.2,10769.0,4,At or below average inequality

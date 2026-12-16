@@ -1,0 +1,221 @@
+{
+  "latest_year": 2024,
+  "states_in_latest_year": 16,
+  "highest_median_income": {
+    "state": "W.P. Kuala Lumpur",
+    "rm_per_month": 10802.0
+  },
+  "lowest_median_income": {
+    "state": "Kelantan",
+    "rm_per_month": 4083.0
+  },
+  "top_to_bottom_median_ratio_latest": 2.65,
+  "ranking_top5": [
+    {
+      "state": "W.P. Kuala Lumpur",
+      "median": 10802.0,
+      "gini": 0.375,
+      "poverty_absolute": 1.0
+    },
+    {
+      "state": "W.P. Putrajaya",
+      "median": 10769.0,
+      "gini": 0.324,
+      "poverty_absolute": 0.2
+    },
+    {
+      "state": "Selangor",
+      "median": 10726.0,
+      "gini": 0.332,
+      "poverty_absolute": 0.9
+    },
+    {
+      "state": "Johor",
+      "median": 7712.0,
+      "gini": 0.348,
+      "poverty_absolute": 2.5
+    },
+    {
+      "state": "Pulau Pinang",
+      "median": 7386.0,
+      "gini": 0.311,
+      "poverty_absolute": 1.9
+    }
+  ],
+  "ranking_bottom5": [
+    {
+      "state": "Perlis",
+      "median": 4950.0,
+      "gini": 0.334,
+      "poverty_absolute": 3.6
+    },
+    {
+      "state": "Kedah",
+      "median": 4895.0,
+      "gini": 0.334,
+      "poverty_absolute": 8.4
+    },
+    {
+      "state": "Sabah",
+      "median": 4890.0,
+      "gini": 0.405,
+      "poverty_absolute": 17.7
+    },
+    {
+      "state": "Perak",
+      "median": 4687.0,
+      "gini": 0.298,
+      "poverty_absolute": 6.9
+    },
+    {
+      "state": "Kelantan",
+      "median": 4083.0,
+      "gini": 0.356,
+      "poverty_absolute": 11.5
+    }
+  ],
+  "growth_window": {
+    "from": 2014,
+    "to": 2024
+  },
+  "growth_fastest3": [
+    {
+      "state": "Terengganu",
+      "pct": 75.5
+    },
+    {
+      "state": "Selangor",
+      "pct": 72.6
+    },
+    {
+      "state": "Pulau Pinang",
+      "pct": 57.1
+    }
+  ],
+  "growth_slowest3": [
+    {
+      "state": "Negeri Sembilan",
+      "pct": 35.4
+    },
+    {
+      "state": "Sabah",
+      "pct": 30.6
+    },
+    {
+      "state": "W.P. Labuan",
+      "pct": 29.9
+    }
+  ],
+  "growth_median_state_pct": 42.6,
+  "inequality_poverty_year": 2024,
+  "inequality_poverty_states": 16,
+  "gini_poverty_correlation": 0.42,
+  "highest_poverty_states": [
+    {
+      "state": "Sabah",
+      "poverty_absolute": 17.7,
+      "gini": 0.405
+    },
+    {
+      "state": "Kelantan",
+      "poverty_absolute": 11.5,
+      "gini": 0.356
+    },
+    {
+      "state": "Kedah",
+      "poverty_absolute": 8.4,
+      "gini": 0.334
+    }
+  ],
+  "lowest_poverty_states": [
+    {
+      "state": "W.P. Kuala Lumpur",
+      "poverty_absolute": 1.0,
+      "gini": 0.375
+    },
+    {
+      "state": "Selangor",
+      "poverty_absolute": 0.9,
+      "gini": 0.332
+    },
+    {
+      "state": "W.P. Putrajaya",
+      "poverty_absolute": 0.2,
+      "gini": 0.324
+    }
+  ],
+  "highest_gini_state": {
+    "state": "Sabah",
+    "gini": 0.405
+  },
+  "lowest_gini_state": {
+    "state": "Terengganu",
+    "gini": 0.263
+  },
+  "mean_median_window": {
+    "from": 2014,
+    "to": 2024
+  },
+  "ratio_widening_most": {
+    "state": "Perak",
+    "change": 0.08
+  },
+  "ratio_narrowing_most": {
+    "state": "W.P. Labuan",
+    "change": -0.177
+  },
+  "states_where_ratio_widened": 5,
+  "states_in_ratio_comparison": 16,
+  "regional_gap": {
+    "first_year": 1974,
+    "first_ratio": 3.36,
+    "first_top": "Selangor",
+    "first_bottom": "Kelantan",
+    "last_year": 2024,
+    "last_ratio": 2.65,
+    "last_top": "W.P. Kuala Lumpur",
+    "last_bottom": "Kelantan",
+    "min_ratio": 2.49,
+    "min_ratio_year": 1989,
+    "max_ratio": 3.96,
+    "max_ratio_year": 1976
+  },
+  "weighted_trend": {
+    "first_year": 2012,
+    "last_year": 2024,
+    "income_first": 3807.0,
+    "income_last": 7322.0,
+    "gini_first": 0.402,
+    "gini_last": 0.34
+  },
+  "weighted_poverty_revised_line": {
+    "first_year": 2019,
+    "last_year": 2024,
+    "poverty_first": 5.77,
+    "poverty_last": 5.22
+  },
+  "poverty_note": "DOSM revised the poverty line in 2019, so poverty before 2019 is not comparable with 2019 onwards.",
+  "survey_years_in_data": [
+    1974,
+    1976,
+    1979,
+    1984,
+    1987,
+    1989,
+    1992,
+    1995,
+    1997,
+    1999,
+    2002,
+    2004,
+    2007,
+    2009,
+    2012,
+    2014,
+    2016,
+    2019,
+    2020,
+    2022,
+    2024
+  ]
+}
