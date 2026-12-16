@@ -5,6 +5,7 @@
 I answered it with SQL (SQLite) on official Department of Statistics Malaysia (DOSM) household survey data, covering 16 states and federal territories. Python loads the data and draws the charts. A small Streamlit app lets you explore the same database.
 
 ![Overview](reports/figures/overview.png)
+![Dashboard](reports/figures/dashboard.png)
 
 ## Key findings (latest survey year: 2024)
 
